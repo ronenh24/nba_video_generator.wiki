@@ -16,6 +16,6 @@ nba_agent(date, ffmpeg_path, threshold, approve)
 ```
 
 ## Parameters
-- threshold (default True): Players who meet thresholds in [src/nba_video_generator/nba_agent/config.py](src/nba_video_generator/nba_agent/config.py) are considered for videos.
+- threshold (default True): Players who meet thresholds in src/nba_video_generator/nba_agent/config.py are considered for videos.
 - approve (default False): Choice to make a video of chosen player from agent.
 
